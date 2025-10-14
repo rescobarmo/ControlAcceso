@@ -68,7 +68,7 @@ jobs:
         ls -la ./backend/package.json || echo "No package.json"
 
     - name: Construir y hacer push de Backend
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v6
       with:
         context: ./backend
         file: ./backend/Dockerfile
@@ -93,7 +93,7 @@ jobs:
         ls -la ./frontend/package.json || echo "No package.json"
 
     - name: Construir y hacer push de Frontend
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v6
       with:
         context: ./frontend
         file: ./frontend/Dockerfile
@@ -119,7 +119,7 @@ jobs:
         ls -la ./database/Dockerfile || echo "No Dockerfile"
 
     - name: Construir y hacer push de Database
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v6
       with:
         context: ./database
         file: ./database/Dockerfile
