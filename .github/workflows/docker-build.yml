@@ -251,7 +251,7 @@ jobs:
           type=raw,value=latest,enable={{is_default_branch}}
 
     - name: Construir y pushear Backend
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v6
       with:
         context: ./backend
         file: ./backend/Dockerfile
@@ -299,7 +299,7 @@ jobs:
           type=raw,value=latest,enable={{is_default_branch}}
 
     - name: Construir y pushear Frontend
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v6
       with:
         context: ./frontend
         file: ./frontend/Dockerfile
@@ -347,7 +347,7 @@ jobs:
           type=raw,value=latest,enable={{is_default_branch}}
 
     - name: Construir y pushear Database
-      uses: docker/build-push-action@v5
+      uses: docker/build-push-action@v6
       with:
         context: ./database
         file: ./database/Dockerfile
